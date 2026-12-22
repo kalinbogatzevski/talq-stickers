@@ -17,9 +17,12 @@ Android.
 **Send one.** Click the sticker button beside the message box (on a phone it shows while the box is empty), pick a set at the
 top, and click a sticker. It is sent at once. The clock holds the ones you used last.
 
-**Add a set.** In the sticker window, choose **+** at the end of the sets. You see the public sets with a few of their
-stickers: **Add** puts a set among yours, **Remove** takes it out again. Stickers already in your chats stay.
-(TalQ 1.13.1 for Windows, 0.28.1 for Android, or newer.)
+**See it large.** Before you send it: rest the mouse on it, or on a phone touch and hold it. In a chat: click or tap the sticker.
+
+**Find more, and add a set.** Choose **+** at the end of the sets. A window opens with your sets, those of your server and the
+public ones under "More sets". Choose a set to see all its stickers, or search over all of them. **Add** puts a set among
+yours, **Remove** takes it out again. Stickers already in your chats stay.
+(TalQ 1.13.2 for Windows, 0.28.2 for Android, or newer. In 1.13.1 and 0.28.1 the + shows a shorter list.)
 
 **Get one you do not have.** Nothing to do: TalQ fetches the picture by itself. People with an older TalQ or another
 Nextcloud app see an emoji instead.
@@ -61,7 +64,7 @@ One folder per set, with a `set.json` and one PNG per sticker (320 x 320 pixels,
   messages refer to them.
 - A set has at most 60 stickers.
 
-`index.json` lists the sets for "Add stickers" in TalQ: name, author, number of stickers, and up to four of them to show.
+`index.json` lists the sets TalQ shows under "More sets": name, author, number of stickers, and up to four of them to show.
 Raise a set's `rev` when it changes.
 
 ### Sets for your own server
