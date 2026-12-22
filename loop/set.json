@@ -1,0 +1,139 @@
+{
+ "v": 1,
+ "id": "loop",
+ "name": "LOOP",
+ "author": "loopcablesystem.com",
+ "licence": "All rights reserved, used with permission",
+ "stickers": [
+  {
+   "id": "guts",
+   "emoji": "💪",
+   "name": "Got the guts?"
+  },
+  {
+   "id": "all-talk",
+   "emoji": "🗣️",
+   "name": "All talk"
+  },
+  {
+   "id": "who-pulls-you",
+   "emoji": "😉",
+   "name": "Who pulls you?"
+  },
+  {
+   "id": "my-secret",
+   "emoji": "🤫",
+   "name": "My secret?"
+  },
+  {
+   "id": "still-waiting",
+   "emoji": "😎",
+   "name": "Still waiting"
+  },
+  {
+   "id": "feeling-the-pull",
+   "emoji": "🌹",
+   "name": "Feeling the pull?"
+  },
+  {
+   "id": "catch-me",
+   "emoji": "🏄",
+   "name": "Catch me!"
+  },
+  {
+   "id": "keep-up",
+   "emoji": "🌊",
+   "name": "Keep up!"
+  },
+  {
+   "id": "can-you-do-this",
+   "emoji": "🤸",
+   "name": "Can you do this?"
+  },
+  {
+   "id": "prove-it",
+   "emoji": "😏",
+   "name": "Prove it!"
+  },
+  {
+   "id": "just-luck",
+   "emoji": "⏱️",
+   "name": "Still just luck?"
+  },
+  {
+   "id": "too-cold",
+   "emoji": "❄️",
+   "name": "Too cold for you?"
+  },
+  {
+   "id": "malta",
+   "emoji": "⛵",
+   "name": "Malta dared"
+  },
+  {
+   "id": "dammam",
+   "emoji": "☀️",
+   "name": "Dammam delivers!"
+  },
+  {
+   "id": "varna",
+   "emoji": "🤙",
+   "name": "Varna knows"
+  },
+  {
+   "id": "bosnia",
+   "emoji": "🚩",
+   "name": "First in Bosnia!"
+  },
+  {
+   "id": "pula",
+   "emoji": "🏛️",
+   "name": "Ask Pula"
+  },
+  {
+   "id": "pros-know",
+   "emoji": "🔎",
+   "name": "The pros know"
+  },
+  {
+   "id": "level-up",
+   "emoji": "🆙",
+   "name": "Level up here"
+  },
+  {
+   "id": "turn-it-up",
+   "emoji": "🎮",
+   "name": "Turn it up?"
+  },
+  {
+   "id": "planned",
+   "emoji": "💦",
+   "name": "Totally planned"
+  },
+  {
+   "id": "last-one",
+   "emoji": "🥺",
+   "name": "Last one, promise!"
+  },
+  {
+   "id": "hooked",
+   "emoji": "😍",
+   "name": "I'm hooked"
+  },
+  {
+   "id": "train",
+   "emoji": "🏆",
+   "name": "Train on LOOP!"
+  },
+  {
+   "id": "waters-fine",
+   "emoji": "🦆",
+   "name": "Water's fine"
+  },
+  {
+   "id": "coffee",
+   "emoji": "☕",
+   "name": "Coffee. Then LOOP."
+  }
+ ]
+}

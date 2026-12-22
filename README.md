@@ -10,11 +10,12 @@ Android.
 | **Robot** | ![Robot](robot/preview.png) |
 | **Planet** | ![Planet](planet/preview.png) |
 | **Little house** | ![Little house](house/preview.png) |
+| **LOOP**, by [LOOP cable systems](https://loopcablesystem.com) | ![LOOP](loop/preview.png) |
 
 ## How TalQ uses them
 
-You do not need to install anything. These sets come with TalQ (from 1.13 on Windows), and when somebody sends you a
-sticker of a newer set, TalQ gets that set from here by itself.
+You do not need to install anything. The first five sets come with TalQ (from 1.13 on Windows and 0.28 on Android), and when
+somebody sends you a sticker of another set, TalQ gets that set from here by itself.
 
 A sticker is an ordinary chat message with one emoji; its picture is named beside it. Nothing is uploaded to the server, and
 other Nextcloud Talk apps show the emoji.
@@ -54,6 +55,8 @@ Raise `rev` when the set changes.
 
 ## Licence
 
-The stickers are made for TalQ, with the help of an AI image model, and shared under
+The LOOP stickers belong to LOOP and are here with its permission: see [loop/LICENSE.md](loop/LICENSE.md).
+
+All other stickers are made for TalQ, with the help of an AI image model, and shared under
 [Creative Commons Attribution 4.0](LICENSE): use and change them freely, also commercially, and name "TalQ stickers" with a
 link to this page.
