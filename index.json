@@ -1,0 +1,8 @@
+{"v": 1, "sets": [
+ {"id": "koleda", "rev": 1, "name": "Koleda", "author": "TalQ", "count": 16, "show": ["fox-koledar", "fox-santa", "robot-tree", "planet-bauble"]},
+ {"id": "fox", "rev": 1, "name": "Fox", "author": "TalQ", "count": 16, "show": ["hello", "laugh", "love", "thumbsup"]},
+ {"id": "robot", "rev": 1, "name": "Robot", "author": "TalQ", "count": 16, "show": ["hello", "laugh", "love", "thumbsup"]},
+ {"id": "planet", "rev": 1, "name": "Planet", "author": "TalQ", "count": 16, "show": ["hello", "laugh", "love", "thumbsup"]},
+ {"id": "house", "rev": 1, "name": "Little house", "author": "TalQ", "count": 16, "show": ["hello", "laugh", "love", "thumbsup"]},
+ {"id": "loop", "rev": 1, "name": "LOOP", "author": "loopcablesystem.com", "count": 26, "show": ["guts", "hooked", "waters-fine", "coffee"]}
+]}

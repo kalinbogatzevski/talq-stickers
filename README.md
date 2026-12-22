@@ -42,6 +42,9 @@ One folder per set, with a `set.json` and one PNG per sticker (320 x 320 pixels,
   messages refer to them.
 - A set has at most 60 stickers.
 
+`index.json` lists the sets for "Add stickers" in TalQ: name, author, number of stickers, and up to four of them to show.
+Raise a set's `rev` when it changes.
+
 ### Sets for your own server
 
 An administrator can offer sets to everybody who signs in to their Nextcloud with TalQ. Serve the folders at
