@@ -12,6 +12,25 @@ Android.
 | **Little house** | ![Little house](house/preview.png) |
 | **LOOP**, by [LOOP cable systems](https://loopcablesystem.com) | ![LOOP](loop/preview.png) |
 
+## Stickers in TalQ: a short guide
+
+**Send one.** Click the sticker button beside the message box (on a phone it shows while the box is empty), pick a set at the
+top, and click a sticker. It is sent at once. The clock holds the ones you used last.
+
+**Add a set.** In the sticker window, choose **+** at the end of the sets. You see the public sets with a few of their
+stickers: **Add** puts a set among yours, **Remove** takes it out again. Stickers already in your chats stay.
+(TalQ 1.13.1 for Windows, 0.28.1 for Android, or newer.)
+
+**Get one you do not have.** Nothing to do: TalQ fetches the picture by itself. People with an older TalQ or another
+Nextcloud app see an emoji instead.
+
+**Offer your own set to everybody.** Make the folder as described under "The format" below: transparent PNG pictures, 320 x 320
+pixels, and a `set.json` with a name and an emoji for each. Then open an
+[issue](https://github.com/kalinbogatzevski/talq-stickers/issues) or a pull request here. Only send pictures that are yours, and
+say under which licence people may use them.
+
+**Only for your own organisation.** See "Sets for your own server" below: everybody who signs in to that server gets them.
+
 ## How TalQ uses them
 
 You do not need to install anything. The first five sets come with TalQ (from 1.13 on Windows and 0.28 on Android), and when
